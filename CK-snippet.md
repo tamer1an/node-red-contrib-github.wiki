@@ -15,7 +15,7 @@ async function process() {
     
 //    if (counter % 500) {
      await new Promise(r => setTimeout(() => r(), 300));  
-     console.count("fuc")
+     console.count("func")
 //    } 
   }
 }
